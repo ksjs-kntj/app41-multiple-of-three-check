@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>app41-multiple-checker</title>
+  <link rel="stylesheet" href="./style.css" />
+  <meta name="description" content="2の倍数 / 3の倍数 / 両方 / どちらでもない の判定アプリ" />
+</head>
+<body>
+  <main class="container">
+    <h1 class="title">app41-multiple-checker 🎯</h1>
+    <p class="desc">
+      入力した数が <strong>2の倍数 / 3の倍数 / 両方 / どちらでもない</strong> のどれかを判定します。
+    </p>
+
+    <div class="card">
+      <label for="numInput" class="label">数値を入力</label>
+      <input id="numInput" class="input" type="text" inputmode="numeric" placeholder="例: 12" />
+      <button id="btn" class="button" type="button">判定する</button>
+      <p id="status" class="status" aria-live="polite"></p>
+      <p id="result" class="result" aria-live="polite"></p>
+    </div>
+
+    <details class="notes">
+      <summary>学習ルール（抜粋）</summary>
+      <ul>
+        <li>1行1役割／段階ごとにコメントで区切る</li>
+        <li>アロー関数のみ使用</li>
+        <li>命名：〜El / text〜Value / num〜Value / 〜Flag / 〜Func</li>
+      </ul>
+    </details>
+  </main>
+
+  <noscript>このアプリを使うにはJavaScriptを有効にしてください。</noscript>
+  <script src="./script.js"></script>
+</body>
+</html>
